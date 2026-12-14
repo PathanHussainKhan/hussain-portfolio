@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1329" />
+      <stop offset="50%" stop-color="#111f38" />
+      <stop offset="100%" stop-color="#0b1329" />
+    </linearGradient>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.8"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0284c7" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="400" height="400" rx="40" fill="url(#bgGrad)" />
+  <rect width="396" height="396" x="2" y="2" rx="38" fill="none" stroke="url(#primaryGrad)" stroke-width="1.5" stroke-opacity="0.4" />
+
+  <!-- Abstract Tech Grid & AI Nodes -->
+  <g opacity="0.2" stroke="#38bdf8" stroke-width="1">
+    <line x1="50" y1="50" x2="350" y2="50" />
+    <line x1="50" y1="120" x2="350" y2="120" />
+    <line x1="50" y1="280" x2="350" y2="280" />
+    <line x1="50" y1="350" x2="350" y2="350" />
+    <line x1="80" y1="30" x2="80" y2="370" />
+    <line x1="200" y1="30" x2="200" y2="370" />
+    <line x1="320" y1="30" x2="320" y2="370" />
+  </g>
+
+  <!-- AI Neural Network Points -->
+  <circle cx="80" cy="120" r="4" fill="#38bdf8" opacity="0.6"/>
+  <circle cx="140" cy="70" r="3" fill="#818cf8" opacity="0.8"/>
+  <circle cx="260" cy="70" r="3" fill="#818cf8" opacity="0.8"/>
+  <circle cx="320" cy="120" r="4" fill="#38bdf8" opacity="0.6"/>
+  <circle cx="70" cy="240" r="3" fill="#38bdf8" opacity="0.5"/>
+  <circle cx="330" cy="240" r="3" fill="#38bdf8" opacity="0.5"/>
+  <line x1="80" y1="120" x2="140" y2="70" stroke="#38bdf8" stroke-width="1" opacity="0.3"/>
+  <line x1="320" y1="120" x2="260" y2="70" stroke="#38bdf8" stroke-width="1" opacity="0.3"/>
+
+  <!-- Glowing Ring behind Avatar -->
+  <circle cx="200" cy="180" r="105" fill="none" stroke="url(#primaryGrad)" stroke-width="3" filter="url(#cardShadow)" opacity="0.9" />
+  <circle cx="200" cy="180" r="95" fill="#15233e" stroke="#223558" stroke-width="2" />
+
+  <!-- Developer Silhouette / Illustration -->
+  <!-- Body/Shoulders -->
+  <path d="M125 295 C125 240, 160 225, 200 225 C240 225, 275 240, 275 295 Z" fill="#1e293b" stroke="#334155" stroke-width="2" />
+  <path d="M150 295 C150 250, 175 240, 200 240 C225 240, 250 250, 250 295 Z" fill="#0284c7" opacity="0.8" />
+  
+  <!-- Neck -->
+  <rect x="188" y="195" width="24" height="26" rx="6" fill="#cbd5e1" />
+
+  <!-- Head -->
+  <ellipse cx="200" cy="155" rx="42" ry="48" fill="#e2e8f0" />
+
+  <!-- Hair / Modern Style -->
+  <path d="M158 145 C158 115, 175 105, 200 105 C225 105, 242 115, 242 145 C236 125, 218 118, 200 118 C182 118, 164 125, 158 145 Z" fill="#1e293b" />
+  <path d="M165 125 C180 110, 220 110, 235 125 C220 115, 180 115, 165 125 Z" fill="#0f172a" />
+
+  <!-- Glasses / Developer look -->
+  <rect x="168" y="145" width="26" height="18" rx="5" fill="none" stroke="#0284c7" stroke-width="3" />
+  <rect x="206" y="145" width="26" height="18" rx="5" fill="none" stroke="#0284c7" stroke-width="3" />
+  <line x1="194" y1="154" x2="206" y2="154" stroke="#0284c7" stroke-width="3" />
+
+  <!-- Code Bracket Badges floating -->
+  <g transform="translate(60, 190)">
+    <rect width="60" height="34" rx="8" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+    <text x="30" y="22" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">&lt;AI/&gt;</text>
+  </g>
+  <g transform="translate(280, 190)">
+    <rect width="60" height="34" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="30" y="22" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">{Py}</text>
+  </g>
+
+  <!-- Bottom Badge: Pathan Hussain Khan -->
+  <g transform="translate(20, 318)">
+    <rect width="360" height="48" rx="24" fill="#0f172a" stroke="url(#accentGlow)" stroke-width="1.5" />
+    <circle cx="22" cy="24" r="7" fill="#10b981" />
+    <circle cx="22" cy="24" r="3.5" fill="#ffffff" />
+    <text x="38" y="28.5" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Pathan Hussain Khan</text>
+    <text x="340" y="28.5" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#38bdf8" text-anchor="end">B.Tech CSE (AI)</text>
+  </g>
+</svg>
+

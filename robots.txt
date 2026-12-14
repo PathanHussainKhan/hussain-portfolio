@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pathanhussainkhan.github.io/sitemap.xml
